@@ -1,16 +1,16 @@
-By having an automated system, we could potentially be:
+By having an automated system, we could potentially:
 
-#### More welcoming
+#### Be more welcoming
 
  - An informal survey finds BIDS the least welcoming data science unit on campus
 
-#### More privacy
+#### Have more privacy
 
  - An automated system can control access to data, and even provide an automated sanitization / de-identification of data
  - Be able to transparently know "what BIDS knows" about an individual or group (and be able to change this easily)
  - Easier implementation of opt-in / opt-out policies (e.g., "don't record my entry into BIDS")
 
-#### Less work
+#### Do less work
 
  - Right now, there's lots of work that's hard to coordinate at the front of house
  - Easier generation of list of names for reimbursement forms
