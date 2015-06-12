@@ -40,3 +40,18 @@ Welcome to the garmr wiki! You are *welcome* here!
  - Who specifically is in the space?
  - Are there BIDS fellows who aren't showing up?
  - How can we make this a space that our Fellows want to use?
+
+#### Example report
+
+This seems reasonable to the current planning team. What do others think?
+
+```
+                	Unique Individuals	Unique Organizations
+Academic - non UCB	7	                7
+Foundation	        2	                1
+Industry	        19	                14
+LBNL	                11	                6
+UC Berkeley	        173	                54
+UCOP	                4	                1
+TOTAL	                216	                83
+```
