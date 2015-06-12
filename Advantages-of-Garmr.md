@@ -7,6 +7,7 @@ By having an automated system, we could potentially be:
 #### More privacy
 
  - An automated system can control access to data, and even provide an automated sanitization / de-identification of data
+ - Be able to transparently know "what BIDS knows" about an individual or group (and be able to change this easily)
 
 #### Less work
 
