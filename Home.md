@@ -34,3 +34,9 @@ Welcome to the garmr wiki! You are *welcome* here!
 #### Procedure (In Progress)
 - Hopefully can connect this to Google Sheets (or whatever else that can update in real-time), so the front desk staff can monitor and enforce sign-in.
 - Essentially the same as current procedure, but the front desk does not have to manually input data on people coming in, simply monitor it.
+
+#### Things that should stay informal
+
+ - Who specifically is in the space?
+ - Are there BIDS fellows who aren't showing up?
+ - How can we make this a space that our Fellows want to use?
