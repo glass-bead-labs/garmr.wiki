@@ -43,14 +43,14 @@ Welcome to the garmr wiki! You are *welcome* here!
 
 #### Example report
 
-This seems reasonable to the current planning team. What do others think?
+This seems reasonable to the current planning team. What do others think? (Also - 10 points for making a nicer table from the following.)
 
 ```
                 	Unique Individuals	Unique Organizations
 Academic - non UCB	7	                7
 Foundation	        2	                1
 Industry	        19	                14
-LBNL	                11	                6
+LBNL                    11	                6
 UC Berkeley	        173	                54
 UCOP	                4	                1
 TOTAL	                216	                83
