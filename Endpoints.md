@@ -21,6 +21,6 @@ Can also be found by looking at garmr/view.py.
 `/guests`: data for guests (default 10 at a time)  
 `/guests-by-event/{eventID}`: data for guests for events (default 10 at a time)
 `/events/{id}`: data for event  
-`/events`: data for events (default 10 at a time)
-`/guests/add`: add new guest
+`/events`: data for events (default 10 at a time)  
+`/guests/add`: add new guest  
 `/events/add`: add new event  
