@@ -17,6 +17,7 @@ Can also be found by looking at garmr/view.py.
 
 ##For Computers
 (Anything labeled @App.json)
+
 `/guest/{guestID}`: data for a guest
 `/guests`: data for guests (default 10 at a time)  
 `/guests-by-event/{eventID}`: data for guests for events (default 10 at a time)
